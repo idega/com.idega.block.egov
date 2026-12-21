@@ -22,25 +22,19 @@
 	<module>is.idega.idegaweb.egov.application</module>
 	<module>is.idega.idegaweb.egov.bpm</module>
 	<module>is.idega.idegaweb.egov.cases</module>
-	<module>is.idega.idegaweb.egov.cases.focal</module>
 	<module>is.idega.idegaweb.egov.cases.rvk</module>
 	<module>is.idega.idegaweb.egov.citizen</module>
 	<module>is.idega.idegaweb.egov.course</module>
 	<module>is.idega.idegaweb.egov.company</module>
-	<module>is.idega.idegaweb.egov.finances</module>
 	<module>is.idega.idegaweb.egov.message</module>
 	<module>is.idega.idegaweb.egov.serviceoffer</module>
-	<module>is.idega.idegaweb.egov.xformscase</module>
 	<module>is.mentor</module>
 	<module>is.nemanet</module>
 	<module>is.idega.block.family</module>
 	<module>is.idega.block.nationalregister</module>
 	<module>com.idega.block.school</module>
-	<module>is.idega.idegaweb.msi</module>
 	<module>is.idega.idegaweb.member</module>
-	<module>is.idega.nest.rafverk</module>
 	<module>com.idega.company</module>
-    <module>com.idega.xroad.service</module>
     <module>is.idega.webservice</module>
     <module>is.idega.block.agresso</module>
     <module>is.idega.block.pki</module>
@@ -73,12 +67,6 @@
   		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
-        <dependency>
-        	<groupId>com.idega.block.egov</groupId>
-            <artifactId>com.idega.xroad.service</artifactId>
-            <version>${project.version}</version>
-            <type>jar</type>
-        </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.egov</groupId>
   		  <artifactId>is.idega.idegaweb.egov.application</artifactId>
@@ -89,12 +77,6 @@
 	      <groupId>com.idega.block.egov</groupId>
   		  <artifactId>is.idega.idegaweb.egov.cases</artifactId>
   		  <version>${project.version}</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	    	<groupId>com.idega.block.egov</groupId>
-	    	<artifactId>is.idega.idegaweb.egov.cases.focal</artifactId>
-	    	<version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
@@ -141,12 +123,6 @@
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.egov</groupId>
-  		  <artifactId>is.idega.idegaweb.msi</artifactId>
-  		  <version>${project.version}</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.egov</groupId>
   		  <artifactId>is.idega.block.nationalregister</artifactId>
   		  <version>${project.version}</version>
 	      <type>jar</type>
@@ -171,18 +147,6 @@
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.egov</groupId>
-  		  <artifactId>is.idega.nest.rafverk</artifactId>
-  		  <version>${project.version}</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-		  <groupId>com.idega.block.egov</groupId>
-		  <artifactId>is.idega.idegaweb.egov.xformscase</artifactId>
-		  <version>${project.version}</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.egov</groupId>
   		  <artifactId>is.idega.idegaweb.egov.cases.rvk</artifactId>
   		  <version>${project.version}</version>
 	      <type>jar</type>
@@ -196,12 +160,6 @@
 	    <dependency>
 	      <groupId>com.idega.block.egov</groupId>
   		  <artifactId>is.idega.idegaweb.egov.serviceoffer</artifactId>
-  		  <version>${project.version}</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.egov</groupId>
-  		  <artifactId>is.idega.idegaweb.egov.finances</artifactId>
   		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
