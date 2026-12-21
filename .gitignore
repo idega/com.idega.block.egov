@@ -8,3 +8,9 @@ target
 .DS_Store
 .externalToolBuilders
 maven-eclipse.xml
+/com.idega.xroad.service/
+/is.idega.idegaweb.egov.cases.focal/
+/is.idega.idegaweb.egov.finances/
+/is.idega.idegaweb.egov.xformscase/
+/is.idega.idegaweb.msi/
+/is.idega.nest.rafverk/

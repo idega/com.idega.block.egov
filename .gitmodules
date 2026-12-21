@@ -1,11 +1,3 @@
-[submodule "is.idega.idegaweb.egov.finances"]
-	path = is.idega.idegaweb.egov.finances
-	url = ../is.idega.idegaweb.egov.finances.git
-	ignore = all
-[submodule "is.idega.idegaweb.egov.cases.focal"]
-	path = is.idega.idegaweb.egov.cases.focal
-	url = ../is.idega.idegaweb.egov.cases.focal.git
-	ignore = all
 [submodule "com.idega.block.school"]
 	path = com.idega.block.school
 	url = ../com.idega.block.school.git
@@ -37,10 +29,6 @@
 [submodule "is.idega.idegaweb.egov.company"]
 	path = is.idega.idegaweb.egov.company
 	url = ../is.idega.idegaweb.egov.company.git
-	ignore = all
-[submodule "is.idega.idegaweb.egov.xformscase"]
-	path = is.idega.idegaweb.egov.xformscase
-	url = ../is.idega.idegaweb.egov.xformscase.git
 	ignore = all
 [submodule "is.idega.idegaweb.egov.course"]
 	path = is.idega.idegaweb.egov.course
@@ -74,14 +62,6 @@
 	path = is.idega.block.nationalregister
 	url = ../is.idega.block.nationalregister.git
 	ignore = all
-[submodule "is.idega.idegaweb.msi"]
-	path = is.idega.idegaweb.msi
-	url = ../is.idega.idegaweb.msi.git
-	ignore = all
-[submodule "is.idega.nest.rafverk"]
-	path = is.idega.nest.rafverk
-	url = ../is.idega.nest.rafverk.git
-	ignore = all
 [submodule "is.idega.idegaweb.egov.application"]
 	path = is.idega.idegaweb.egov.application
 	url = ../is.idega.idegaweb.egov.application.git
@@ -97,10 +77,6 @@
 [submodule "is.nemanet"]
 	path = is.nemanet
 	url = ../is.nemanet.git
-	ignore = all
-[submodule "com.idega.xroad.service"]
-	path = com.idega.xroad.service
-	url = ../com.idega.xroad.service.git
 	ignore = all
 [submodule "is.idega.block.pki"]
 	path = is.idega.block.pki
